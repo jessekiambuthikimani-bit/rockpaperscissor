@@ -1,0 +1,49 @@
+body {
+    font-family: sans-serif;
+    background-color: #ffffff;
+    text-align: center;
+    flex-direction: column;
+}
+
+p{
+    color: rgb(29, 64, 83);
+}
+
+#head {
+    color: #0ce5dd;
+    /*min-height: 100vh;*/
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#buttons{
+    margin-top: auto;
+    text-align: center;
+    padding: 16px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    width: 100%
+}
+
+#rock, #paper, #scissors{
+    padding: 8px 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    background-color: #0ce5dd;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s, transform 0.1s;
+}
+
+#players{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px
+}
+
+
+
